@@ -1,0 +1,27 @@
+{
+  "name": "cortex-backend",
+  "version": "1.0.0",
+  "description": "Cortex — RAG-Powered Document Intelligence API",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "check": "node --check src/server.js && node --check src/app.js"
+  },
+  "keywords": ["rag", "langchain", "gemini", "vector-search", "document-qa"],
+  "author": "Abdullah Danish",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "@langchain/core": "^0.3.0",
+    "@langchain/google-genai": "^0.1.6",
+    "cors": "^2.8.6",
+    "csv-parse": "^6.2.1",
+    "dotenv": "^16.4.5",
+    "express": "^5.2.1",
+    "langchain": "^0.3.0",
+    "multer": "^2.1.1",
+    "pdf-parse": "^2.4.5"
+  }
+}
