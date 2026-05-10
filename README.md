@@ -8,13 +8,6 @@ Cortex is a full-stack Retrieval-Augmented Generation (RAG) application inspired
 
 ---
 
-## 🌐 Live Demo
-
-> **Live Project:** [https://your-deployment-url.vercel.app](https://your-deployment-url.vercel.app)
-> **Backend API:** [https://your-backend-url.onrender.com](https://your-backend-url.onrender.com)
-
----
-
 ## 📐 System Architecture
 
 ```mermaid
